@@ -1,0 +1,10 @@
+{
+  "github_commit": "bb3e63f648a776c50c1f37c883a4e3abc24e81b0",
+  "github_commit_url": "https://github.com/F-Alharbi/FFW-Vision/commit/bb3e63f648a776c50c1f37c883a4e3abc24e81b0",
+  "wandb_project_url": "https://forge.coreweave.com/wandb/faisal-max54-kaust/traffic-parking-occupancy",
+  "wandb_run_url": "https://forge.coreweave.com/wandb/faisal-max54-kaust/traffic-parking-occupancy/runs/ffw-feedback-20261202",
+  "wandb_run_state": "Finished",
+  "wandb_artifact_url": "https://forge.coreweave.com/wandb/faisal-max54-kaust/traffic-parking-occupancy/artifacts/evaluation/phase2-feedback-corrected-evidence/v0",
+  "wandb_artifact_files": 71,
+  "wandb_artifact_display_size": "336.4MB"
+}
