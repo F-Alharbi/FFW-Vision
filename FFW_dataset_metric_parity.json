@@ -1,0 +1,13 @@
+{
+  "detector": {
+    "pytorch_mAP50": 0.7534006134561009,
+    "onnx_mAP50": 0.7534006134561009,
+    "absolute_difference": 0.0
+  },
+  "segmentation": {
+    "pytorch_parking_miou": 0.04939603945654575,
+    "onnx_parking_miou": 0.04939591925306289,
+    "absolute_difference": 1.202034828617915e-07
+  },
+  "tolerance": 0.001
+}

@@ -1,0 +1,8 @@
+torch==2.14.1+cu130
+ultralytics==8.4.214
+onnx==1.23.2
+onnxruntime==1.32.0
+segmentation-models-pytorch==0.6.0
+fastapi==0.141.1
+uvicorn==0.54.0
+python-multipart==0.0.33

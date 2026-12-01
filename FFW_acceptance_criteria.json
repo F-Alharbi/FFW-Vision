@@ -1,0 +1,13 @@
+{
+  "set_after_phase2": true,
+  "set_before_corrected_evaluation": true,
+  "vehicle_test_AP50_min": 0.7,
+  "heldout_camera_occupancy_macro_F1_min": 0.9,
+  "analyze_throughput_images_per_second_min": 1.0,
+  "analyze_p95_ms_max": 1000,
+  "onnx_logits_atol": 0.0001,
+  "onnx_logits_rtol": 0.001,
+  "onnx_mask_agreement_min": 0.999,
+  "onnx_matched_box_IoU_min": 0.99,
+  "onnx_confidence_difference_max": 0.001
+}

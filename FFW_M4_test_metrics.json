@@ -1,0 +1,87 @@
+{
+  "split": "held-out sequences for newly trained detector",
+  "images": 1200,
+  "mAP50": 0.7534006134561009,
+  "mAP50_95": 0.5935018104808201,
+  "per_class": [
+    {
+      "class": "car",
+      "instances": 9568,
+      "AP50": 0.8708113073585123,
+      "AP50_95": 0.671088332914996,
+      "precision": 0.8915607465933815,
+      "recall": 0.8137541806020067,
+      "f1": 0.8508824654390471
+    },
+    {
+      "class": "van",
+      "instances": 1091,
+      "AP50": 0.7480557325477679,
+      "AP50_95": 0.6009503670664795,
+      "precision": 0.8303886925795053,
+      "recall": 0.6461961503208066,
+      "f1": 0.7268041237113403
+    },
+    {
+      "class": "bus",
+      "instances": 70,
+      "AP50": 0.8300533237481873,
+      "AP50_95": 0.6500989756252611,
+      "precision": 0.7468354430379747,
+      "recall": 0.8428571428571429,
+      "f1": 0.7919463087248322
+    },
+    {
+      "class": "others",
+      "instances": 56,
+      "AP50": 0.564682090169936,
+      "AP50_95": 0.4518695663165436,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4
+    }
+  ],
+  "macro_f1": 0.6924082244688049,
+  "operating_point": {
+    "size": 640,
+    "confidence": 0.4,
+    "nms_iou": 0.3,
+    "precision": 0.9021753654669149,
+    "recall": 0.6827341031918723,
+    "macro_f1": 0.7304523465884675
+  },
+  "recall_by_size": {
+    "small": {
+      "matched": 3349,
+      "instances": 5305,
+      "recall": 0.6312912346842602
+    },
+    "medium": {
+      "matched": 4755,
+      "instances": 4985,
+      "recall": 0.9538615847542627
+    },
+    "large": {
+      "matched": 460,
+      "instances": 495,
+      "recall": 0.9292929292929293
+    }
+  },
+  "size_definition": "COCO area bins after aspect-preserving scaling to selected inference size",
+  "fp_counts": {
+    "background": 696,
+    "localisation": 33,
+    "classification": 373,
+    "classification_and_localisation": 9,
+    "duplicate": 0
+  },
+  "fn_factor_counts": {
+    "small": 1956,
+    "annotated_occlusion": 90,
+    "annotated_truncation": 55,
+    "other_or_unestablished": 120
+  },
+  "fn_factor_rule": "Mutually exclusive priority: small, annotated occlusion, annotated truncation, other. These are observed factors, not established causes.",
+  "evaluation_protocol": "Converted YOLO annotation evaluation. Source ignore regions were not excluded; this is not an official UA-DETRAC benchmark result.",
+  "fp_interpretation": "Unmatched predictions relative to retained annotations. Some visually valid vehicles are unannotated or overlap source ignore regions, so background-type unmatched predictions are not all proven hallucinations."
+}

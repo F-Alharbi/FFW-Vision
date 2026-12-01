@@ -1,0 +1,45 @@
+{
+  "criteria_set_after_phase2": true,
+  "vehicle_AP50": {
+    "threshold": 0.7,
+    "measured": 0.7534006134561009,
+    "pass": true
+  },
+  "occupancy_macro_F1": {
+    "threshold": 0.9,
+    "measured": 0.4642888014667786,
+    "pass": false
+  },
+  "analyze_FPS": {
+    "threshold": 1.0,
+    "measured": 1.6596382711024182,
+    "pass": true
+  },
+  "analyze_p95_ms": {
+    "threshold": 1000,
+    "measured": 1026.2684387494114,
+    "pass": false
+  },
+  "sample_parity": {
+    "pass": true
+  },
+  "dataset_metric_parity": {
+    "tolerance": 0.001,
+    "pass": true
+  },
+  "invalid_uploads": {
+    "measured": {
+      "empty": 400,
+      "corrupt": 400,
+      "missing": 422
+    },
+    "pass": true
+  },
+  "decision": "NO-GO",
+  "manifest_integrity": {
+    "pass": true
+  },
+  "response_artifacts": {
+    "pass": true
+  }
+}
